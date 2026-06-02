@@ -1,0 +1,14 @@
+openai
+streamlit
+sentence-transformers
+numpy
+pandas
+pypdf
+tqdm
+python-dotenv
+
+torch
+transformers
+scikit-learn
+scipy
+huggingface-hub

@@ -1,0 +1,37 @@
+# Secrets
+openai_key.txt
+.env
+app/streamlit_app/openai_key.txt
+
+# Raw data
+data/raw/*
+*.pdf
+
+# Processed data
+data/processed/*
+data/graphs/*
+
+# Generated embeddings
+app/streamlit_app/chunks_juridicos_embeddings.jsonl
+
+# Obsidian
+visualization/obsidian_vault/
+visualization/obsidian_vault.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+*.safetensors
+*.bin
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
