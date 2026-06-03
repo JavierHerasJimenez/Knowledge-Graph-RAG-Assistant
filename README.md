@@ -1,96 +1,130 @@
-# Advanced AI Assistant for Complex Document Analysis
+# Fraud Analysis RAG Knowledge Graph
 
 ## Overview
 
-This project is an AI-assisted system designed for the analysis of complex documents through Retrieval-Augmented Generation (RAG) and graph-based entity exploration.
+This project is an AI-powered document intelligence system designed to support the analysis of complex documentary evidence in fraud, corruption, financial crime, compliance, and investigative environments.
 
-The system processes long legal or technical documents, extracts their content, generates semantic embeddings, enables question answering over the document, and builds a relationship graph between relevant entities using Obsidian.
+The system combines:
+
+- Retrieval-Augmented Generation (RAG)
+- Large Language Models (LLMs)
+- Knowledge Graph construction
+- Obsidian-based relationship exploration
+
+to transform large unstructured documents into an interactive investigation environment.
+
+The objective is not only to answer questions about a document, but also to uncover, visualize, and explore the network of relationships hidden within it.
 
 ---
 
-## Objective
+## Demonstration Case
 
-The objective of this project is to transform complex unstructured documents into an interactive analysis environment.
+For demonstration purposes, the project was developed using the public judgment of the Bárcenas case, one of the most significant corruption and illicit financing investigations in recent Spanish political history.
 
-The system allows users to:
+Source document:
 
-- Ask natural language questions about the document
-- Retrieve the most relevant text fragments
-- Generate grounded AI answers using RAG
-- Extract people, legal entities, and relationships
-- Explore entity connections through an Obsidian knowledge graph
+https://es.scribd.com/document/535651682/2021-10-28-Sentencia-Papeles-de-Barcenas
+
+The judgment provides an ideal case study because it contains:
+
+- Multiple actors
+- Corporate entities
+- Financial transactions
+- Institutional relationships
+- Documentary evidence
+- Complex factual narratives
+
+The same methodology can be applied to any large document collection involving fraud, compliance, investigations, audits, due diligence processes, or intelligence analysis.
+
+---
+
+## Project Goal
+
+Traditional document review becomes increasingly difficult as the volume of information grows and relationships become more complex.
+
+The goal of this project is to augment human analysis by providing:
+
+- Semantic search across large documents
+- Grounded question answering
+- Entity extraction
+- Relationship discovery
+- Graph-based exploration
+- Evidence-supported investigation workflows
+
+The system allows investigators to move from isolated facts to a connected understanding of the underlying network.
+
+---
+
+## Why Combine RAG and Knowledge Graphs?
+
+Most RAG systems excel at retrieving information and answering questions.
+
+However, complex fraud investigations often require understanding how people, organizations, transactions, and events relate to one another.
+
+This project combines:
+
+### RAG
+
+To locate relevant information and answer questions grounded in the source document.
+
+### LLMs
+
+To interpret context and extract structured information.
+
+### Knowledge Graphs
+
+To represent relationships between entities.
+
+### Obsidian
+
+To visually explore the resulting network and navigate relationships in an intuitive way.
+
+This combination enables both document-level understanding and network-level investigation.
 
 ---
 
 ## Main Features
 
 - PDF text extraction
-- Legal / structural document chunking
-- Multilingual semantic embeddings
-- Semantic search over document fragments
-- Retrieval-Augmented Generation (RAG)
-- Streamlit-based interactive assistant
-- Entity and relationship extraction
-- Graph consolidation and normalization
-- Obsidian vault export for relationship exploration
+- Structural document analysis
+- Semantic chunking
+- Multilingual embeddings
+- Similarity search
+- Retrieval-Augmented Generation
+- Streamlit conversational interface
+- Entity extraction
+- Relationship extraction
+- Knowledge graph generation
+- Obsidian vault export
 
 ---
 
-## Project Pipeline
+## Investigation Workflow
 
 ```text
-PDF Document
-    ↓
+Source Document
+        ↓
 Page Extraction
-    ↓
-Legal / Structural Sections
-    ↓
-Text Chunking
-    ↓
+        ↓
+Legal / Structural Segmentation
+        ↓
+Semantic Chunking
+        ↓
 Embedding Generation
-    ↓
-Semantic Search
-    ↓
+        ↓
+Similarity Search
+        ↓
 Retrieval-Augmented Generation
-    ↓
-AI Question Answering
-    ↓
-Entity and Relationship Extraction
-    ↓
+        ↓
+Question Answering
+        ↓
+Entity Extraction
+        ↓
+Relationship Extraction
+        ↓
 Graph Consolidation
-    ↓
+        ↓
 Obsidian Knowledge Graph
-```
-
----
-
-## Project Structure
-
-```text
-chatbot_info/
-│
-├── app/
-│   └── streamlit_app/
-│       └── app.py
-│
-├── notebooks/
-│   └── Info_chatbot.ipynb
-│
-├── examples/
-│
-├── docs/
-│
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── graphs/
-│
-├── visualization/
-│   └── obsidian_vault/
-│
-├── README.md
-├── requirements.txt
-└── .gitignore
 ```
 
 ---
@@ -109,42 +143,26 @@ chatbot_info/
 
 ---
 
-## Retrieval-Augmented Generation
+## Use Cases
 
-The project uses a RAG architecture to answer questions over the source document.
+The methodology demonstrated in this repository can be applied to:
 
-### Process
-
-1. The document is divided into structured chunks.
-2. Each chunk is converted into a semantic embedding.
-3. A user question is embedded.
-4. The most similar chunks are retrieved.
-5. The retrieved context is passed to an OpenAI model.
-6. The model generates a grounded answer based exclusively on the retrieved fragments.
-
----
-
-## Knowledge Graph and Obsidian
-
-In addition to RAG, the project extracts entities and relationships from the document.
-
-The extracted graph focuses on:
-
-- People
-- Legal entities
-- Roles
-- Payments
-- Economic relationships
-- Institutional links
-- Supporting evidence from the source document
-
-The resulting graph is exported as an Obsidian vault, where each entity becomes a Markdown note and relationships are represented through wiki-style links.
+- Fraud investigations
+- Financial crime analysis
+- Anti-corruption investigations
+- Internal audits
+- Regulatory compliance
+- Corporate intelligence
+- Due diligence
+- Risk analysis
+- Legal document review
+- Large-scale documentary analysis
 
 ---
 
 ## Streamlit Application
 
-The project includes a Streamlit interface that allows users to interact with the document through natural language questions.
+The project includes a Streamlit-based interface that allows users to interact with the source document through natural language.
 
 ### Run the application
 
@@ -157,24 +175,14 @@ streamlit run app.py
 
 ## Security Note
 
-API keys and private documents are not included in this repository.
+API keys and private documents are intentionally excluded from this repository.
 
-The following resources are intentionally excluded:
-
-- API keys
-- Original PDF documents
-- Generated embeddings
-- Processed JSON / JSONL files
-- Obsidian generated vaults
-- Large model files
+Generated data, embeddings, processed outputs, and Obsidian exports are also excluded to keep the repository lightweight and reproducible.
 
 ---
 
 ## Status
 
-This project is a working prototype for AI-assisted complex document analysis.
+This project is a working prototype demonstrating how Retrieval-Augmented Generation, Large Language Models, and Knowledge Graphs can be combined to support the investigation and analysis of complex documentary evidence.
 
-It demonstrates how Retrieval-Augmented Generation, semantic search, large language models, and graph-based knowledge representation can be combined to support the analysis of long and complex documents.
-
----
-
+The project illustrates a practical approach to uncovering hidden relationships, understanding organizational structures, and exploring complex fraud or corruption schemes through AI-assisted analysis.
